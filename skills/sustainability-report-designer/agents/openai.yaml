@@ -1,0 +1,8 @@
+interface:
+  display_name: "Sustainability Report Designer"
+  short_description: "Design and quality-check sustainability reports page by page"
+  brand_color: "#287A61"
+  default_prompt: "Help me plan and design my sustainability report page by page. Review my content, propose a consistent visual system, and create readable, evidence-led layouts."
+
+policy:
+  allow_implicit_invocation: true
